@@ -1,0 +1,14 @@
+/* TEAM */
+Studio: MyDesignNexus
+Site: https://www.mydesignnexus.in/
+Credit: Designed and developed by MyDesignNexus
+Watermark: mydesignnexus
+
+/* PRODUCT */
+Name: Kathana (ಕಥನ / कथन)
+Description: Regional AI UGC Ad Studio for Indian D2C brands and agencies
+Languages: English, Hindi, Kannada, Tamil, Telugu
+
+/* STANDARDS */
+Stack: React 19, TypeScript, Vite, Tailwind CSS, GSAP 3, React Three Fiber, Express, Drizzle ORM, FFmpeg, Chromium
+Accessibility: WCAG 2.2 AA

@@ -1,0 +1,119 @@
+/*!
+ * Kathana · Designed and developed by MyDesignNexus (https://www.mydesignnexus.in/)
+ * mydesignnexus
+ */
+
+:root,
+html.dark {
+  color-scheme: dark;
+
+  /* Colour tokens — Dark (default): Edit suite, kesar light */
+  --paper: #0E1014;
+  --surface: #161920;
+  --surface-2: #1E222B;
+  --line: #2B303B;
+  --ink: #EEF0F3;
+  --ink-2: #A3A9B4;
+  --primary: #FF8A3D;
+  --on-primary: #1A0B02;
+  --winner: #C6F432;
+  --on-winner: #121A00;
+  --info: #7FB2F5;
+  --ok: #5CC98F;
+  --warn: #F2C14E;
+  --error: #F47067;
+
+  /* Semantic aliases for shadcn/Radix components */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --destructive: var(--error);
+  --destructive-foreground: #1A0605;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--primary);
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--on-primary);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--primary);
+
+  /* Chart series order */
+  --chart-1: var(--primary);
+  --chart-2: var(--info);
+  --chart-3: var(--ok);
+  --chart-4: var(--ink-2);
+  --chart-5: var(--winner);
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-caption-latin: "Baloo 2", sans-serif;
+  --font-caption-hi: "Baloo 2", sans-serif;
+  --font-caption-kn: "Baloo Tamma 2", sans-serif;
+  --font-caption-ta: "Baloo Thambi 2", sans-serif;
+  --font-caption-te: "Baloo Tammudu 2", sans-serif;
+
+  /* Spacing scale (4, 8, 12, 16, 20, 24, 32, 40, 56, 80) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-14: 56px;
+  --space-20: 80px;
+
+  /* Radius tokens */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-phone: 22px;
+  --radius: 10px;
+
+  /* Beautiful Shadows (neutral layered elevation) */
+  --shadow-1: 0px 2px 3px -1px rgba(0, 0, 0, 0.28), 0px 1px 0px 0px rgba(255, 255, 255, 0.03), 0px 0px 0px 1px rgba(255, 255, 255, 0.06);
+  --shadow-2: 0px 0px 0px 1px rgba(255, 255, 255, 0.07), 0px 4px 8px -2px rgba(0, 0, 0, 0.45), 0px 16px 32px -8px rgba(0, 0, 0, 0.55);
+  --shadow-lift: 0px 6px 12px -2px rgba(0, 0, 0, 0.5), 0px 20px 40px -10px rgba(0, 0, 0, 0.65), 0px 0px 0px 1px rgba(255, 138, 61, 0.35);
+}
+
+html.light {
+  color-scheme: light;
+
+  /* Colour tokens — Light theme */
+  --paper: #F6F5F2;
+  --surface: #FFFFFF;
+  --surface-2: #EEECE7;
+  --line: #DCD9D2;
+  --ink: #14161A;
+  --ink-2: #5B606A;
+  --primary: #B4490C;
+  --on-primary: #FFFFFF;
+  --winner: #4C6B00;
+  --on-winner: #FFFFFF;
+  --info: #2457A8;
+  --ok: #2E7D4F;
+  --warn: #8A5D00;
+  --error: #B42318;
+  --destructive-foreground: #FFFFFF;
+
+  --shadow-1: 0px 2px 3px -1px rgba(0, 0, 0, 0.08), 0px 1px 0px 0px rgba(25, 28, 33, 0.02), 0px 0px 0px 1px rgba(25, 28, 33, 0.08);
+  --shadow-2: 0px 0px 0px 1px rgba(0, 0, 0, 0.06), 0px 3px 6px -1.5px rgba(0, 0, 0, 0.06), 0px 12px 24px -6px rgba(0, 0, 0, 0.09);
+  --shadow-lift: 0px 4px 10px -2px rgba(0, 0, 0, 0.12), 0px 20px 40px -12px rgba(0, 0, 0, 0.18), 0px 0px 0px 1px rgba(180, 73, 12, 0.3);
+}
